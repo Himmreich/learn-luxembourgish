@@ -3,7 +3,7 @@
 #   - Si le contenu est invalide, le build échoue (on ne déploie pas une erreur).
 #   - Si le LOD est injoignable, le build continue sans enregistrements (voix de synthèse).
 # ---------------------------------------------------------------------------
-FROM python:3.12-slim AS build
+FROM python:3.13-slim AS build
 WORKDIR /work
 COPY tools/ tools/
 COPY site/content/ site/content/
